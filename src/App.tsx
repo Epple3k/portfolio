@@ -342,7 +342,7 @@ function CaseStudy({project,animate}:{project:Project;animate:boolean}){
     <div className={`case-content${project.coverImage?'':' case-content--text-only'}`} data-ribbon-theme="light">
       <section id="overview" tabIndex={-1} className="case-overview snap-section">
         {!project.coverImage&&title}
-        <div className="case-overview__main"><p className="eyebrow">00 / overview</p><p className="case-lead">{project.description}</p><div className="inline-links"><a href={project.live} target="_blank" rel="noreferrer">open project ↗</a><a href={project.source} target="_blank" rel="noreferrer">source ↗</a></div></div>
+        <div className="case-overview__main"><p className="eyebrow">00 / overview</p><p className="case-lead">{project.description}</p><div className="inline-links"><a href={project.live} target="_blank" rel="noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M13 5h6v6M19 5l-9 9"/><path d="M19 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>open project</a><a href={project.source} target="_blank" rel="noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>source</a></div></div>
         <dl className="metadata"><dt>role</dt><dd>{project.role}</dd><dt>status</dt><dd>{project.status}</dd>{project.disciplines&&<><dt>disciplines</dt><dd>{project.disciplines}</dd></>}</dl>
         <CaseContents project={project} mobile/>
       </section>
