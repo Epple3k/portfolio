@@ -40,9 +40,12 @@ a.project-cover:hover .project-cover__arrow{transform:translate(3px,-3px);}
 .case-overview{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(210px,1fr);gap:clamp(30px,7vw,110px);padding:clamp(70px,12vw,160px) var(--pad);border-bottom:1px solid var(--rule);}
 .case-overview h1{font-weight:400;font-size:clamp(48px,8vw,114px);letter-spacing:-.065em;line-height:.95;margin:16px 0 25px;}
 .case-lead{font-size:clamp(21px,3vw,37px);line-height:1.25;letter-spacing:-.025em;max-width:750px;}
-.inline-links{display:flex;flex-wrap:wrap;gap:20px;margin-top:30px;font-size:15px;}
+.inline-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:30px;font-size:clamp(19px,1.8vw,23px);font-weight:500;line-height:1.25;}
+.inline-links a{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:5px 0;border-bottom:1px solid currentColor;}
+.inline-links a svg{width:1.05em;height:1.05em;flex:none;}
+.inline-links a:hover{border-bottom-width:2px;padding-bottom:4px;text-decoration:none;}
 .inline-links a,.text-link,.info-links a,.case-footer a:hover,.directory-row:hover{color:#b93600;}
-.inline-links a:hover,.text-link:hover,.info-links a:hover{text-decoration:underline;text-underline-offset:4px;}
+.text-link:hover,.info-links a:hover{text-decoration:underline;text-underline-offset:4px;}
 .metadata{align-self:end;display:grid;gap:6px;font-size:16px;line-height:1.45;max-width:340px;}
 .metadata dt{color:#666;font-size:12px;text-transform:uppercase;letter-spacing:.04em;}.metadata dd+dt{margin-top:16px;}
 .case-layout{display:grid;grid-template-columns:minmax(175px,1fr) minmax(0,3fr);gap:clamp(25px,5vw,90px);padding:64px var(--pad) 100px;align-items:start;max-width:1600px;margin:0 auto;}
