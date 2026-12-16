@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/generate-seo-pages.mjs && vite build",
+    "build": "vite build",
     "preview": "vite preview",
-    "format": "oxfmt"
+    "format": "oxfmt",
+    "build:static": "vite build && node scripts/static-routes.mjs",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "posthog-js": "1.436.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -21,8 +22,8 @@
     "@vitejs/plugin-react": "^6.0.0",
     "tailwindcss": "^4.0.0",
     "@tailwindcss/vite": "^4.0.0",
-    "oxfmt": "^0.2.0",
+    "oxfmt": "^0.76.0",
     "typescript": "^5.7.0",
-    "vite": "^8.0.5"
+    "vite": "^8.1.7"
   }
 }
