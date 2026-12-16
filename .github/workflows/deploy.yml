@@ -37,7 +37,7 @@ jobs:
           cache: pnpm
 
       - run: pnpm install --no-frozen-lockfile
-      - run: pnpm run build
+      - run: pnpm run build:static
         env:
           VITE_POSTHOG_KEY: ${{ vars.VITE_POSTHOG_KEY }}
 
